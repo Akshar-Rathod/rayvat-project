@@ -5,3 +5,11 @@
 ### and due to time limit i am not able to finish the task, kindly note that !
 
 ## still i finished authentication, showing products, pagination, category wise filteration, routing etc...
+
+## Thankyou for this Opportunity to give the tests and practicle task !!
+
+### Akshar Rathod
+
+### aksharrathod394@gmail.com
+
+### +91 7041816505
